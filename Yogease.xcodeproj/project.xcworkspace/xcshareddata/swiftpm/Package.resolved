@@ -1,0 +1,15 @@
+{
+  "originHash" : "f4cb4d9d6492c18f50982ef1ab152fa1442acdf728cf7d4f1edb0b4382fd3629",
+  "pins" : [
+    {
+      "identity" : "wisp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/nolanMinsung/Wisp.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "e85f519ab749031988e5435d2a3125bd09a18713"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		523D360F2E43A37200B4D9D3 /* Wisp in Frameworks */ = {isa = PBXBuildFile; productRef = 523D360E2E43A37200B4D9D3 /* Wisp */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		525AAA692E414A5D00E8AF12 /* Yogease.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yogease.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				523D360F2E43A37200B4D9D3 /* Wisp in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = Yogease;
 			packageProductDependencies = (
+				523D360E2E43A37200B4D9D3 /* Wisp */,
 			);
 			productName = Yogease;
 			productReference = 525AAA692E414A5D00E8AF12 /* Yogease.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 525AAA602E414A5D00E8AF12;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				523D360D2E43A33400B4D9D3 /* XCRemoteSwiftPackageReference "Wisp" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 525AAA6A2E414A5D00E8AF12 /* Products */;
 			projectDirPath = "";
@@ -324,6 +333,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		523D360D2E43A33400B4D9D3 /* XCRemoteSwiftPackageReference "Wisp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nolanMinsung/Wisp.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		523D360E2E43A37200B4D9D3 /* Wisp */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 523D360D2E43A33400B4D9D3 /* XCRemoteSwiftPackageReference "Wisp" */;
+			productName = Wisp;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 525AAA612E414A5D00E8AF12 /* Project object */;
 }
